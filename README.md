@@ -22,8 +22,6 @@ Kendi fikirlerimden çalışan araçlar geliştiriyorum: yapay zekâ uygulamalar
   <img src="https://skillicons.dev/icons?i=nodejs,linux,git&perline=3" alt="Araçlar" />
 </p>
 
-**Otomasyon:** WhatsApp Cloud API · Playwright · OR-Tools
-
 ---
 
 ## 🚀 Projeler
