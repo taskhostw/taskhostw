@@ -17,7 +17,7 @@ Kendi fikirlerimden çalışan araçlar geliştiriyorum: yapay zekâ uygulamalar
 ## 🛠️ Teknolojiler
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,py,fastapi,mysql&perline=5" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,fastapi,mysql,rust&perline=5" alt="Backend" /><br/>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&perline=7" alt="Frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,linux,git&perline=3" alt="Araçlar" />
 </p>
